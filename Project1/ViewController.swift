@@ -28,6 +28,7 @@ class ViewController: UITableViewController {
         }
         
         print(pictures)
+        pictures.sort()
     }
 
     override func tableView(_ tableView: UITableView, numberOfRowsInSection section: Int) -> Int {
