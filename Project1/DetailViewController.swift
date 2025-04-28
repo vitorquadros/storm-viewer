@@ -21,6 +21,7 @@ class DetailViewController: UIViewController {
         navigationItem.largeTitleDisplayMode = .never
         
         navigationItem.rightBarButtonItem = UIBarButtonItem(barButtonSystemItem: .action, target: self, action: #selector(shareTapped))
+//        navigationItem.rightBarButtonItem = UIBarButtonItem(barButtonSystemItem: .action, target: self, action: #selector(recommendApp))
 
         if let imageToLoad = selectedImage {
             imageView.image = UIImage(named: imageToLoad)
@@ -49,6 +50,14 @@ class DetailViewController: UIViewController {
         present(vc, animated: true)
     }
     
+//    @objc func recommendApp() {
+//        let message = "Check out this cool app for viewing storm images!"
+//        
+//        let vc = UIActivityViewController(activityItems: [message], applicationActivities: [])
+//        vc.popoverPresentationController?.barButtonItem = navigationItem.rightBarButtonItem
+//        present(vc, animated: true)
+//    }
+//
 
     /*
     // MARK: - Navigation
